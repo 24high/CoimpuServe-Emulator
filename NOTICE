@@ -1,0 +1,45 @@
+CoimpuServe Emulator
+Copyright 2026 Dennis Heine
+
+Diese Software ist unter der Apache License, Version 2.0 lizenziert.
+Eine Kopie der Lizenz liegt in der Datei LICENSE und ist abrufbar unter:
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+
+================================================================================
+NICHT von dieser Lizenz erfasst
+================================================================================
+
+Der folgende Inhalt stammt nicht vom Urheber dieses Projekts, sondern von
+Dritten. Er wird ausschliesslich zu Zwecken der Interoperabilitaet, Analyse
+und Dokumentation mitgefuehrt und steht NICHT unter der Apache License 2.0.
+Alle Rechte daran verbleiben bei den jeweiligen Rechteinhabern.
+
+1. Scripts/
+   Original-Verbindungsskripte von WinCIM (*.SCR, *.001).
+   Copyright (c) 1996 by CompuServe Incorporated, Columbus, Ohio.
+
+2. CS3.reko/, CS3COR.reko/, src/
+   Ausgaben des Reko-Decompilers sowie extrahierte Ressourcen (Dialoge,
+   Zeichenketten, Symbole) der ausfuehrbaren Dateien von WinCIM 3.0.2
+   (CS3.EXE, CS3COR.DLL, CCTN240C.DLL).
+   Abgeleitete Werke der Originalbinaerdateien; Copyright bei CompuServe
+   Incorporated bzw. deren Rechtsnachfolgern.
+
+3. re/
+   Mit Ghidra erzeugte Dekompilate einzelner Funktionen derselben
+   Binaerdateien, erstellt zur Dokumentation des Netzprotokolls.
+   Ebenfalls abgeleitete Werke; Copyright wie unter 2.
+
+4. encode_func.txt
+   Analyse-Zwischenergebnis, das Auszuege aus den unter 2. genannten
+   Decompiler-Ausgaben enthaelt.
+
+Die Apache License 2.0 gilt fuer den uebrigen, eigenstaendig verfassten
+Teil des Projekts - insbesondere die C#-Quelldateien im Wurzelverzeichnis
+und unter Properties/ und tools/, die Python-Werkzeuge sowie die
+Dokumentation (*.md).
+
+CompuServe und WinCIM sind Marken der jeweiligen Rechteinhaber. Dieses
+Projekt steht in keiner Verbindung zu CompuServe Incorporated.

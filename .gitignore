@@ -1,0 +1,34 @@
+# .gitignore (dotnet)
+
+# --- .NET ---
+bin/
+obj/
+publish/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+.vs/
+*.user
+*.suo
+*.userprefs
+*.cache
+TestResults/
+packages/
+artifacts/
+BenchmarkDotNet.Artifacts/
+*.nupkg
+*.snupkg
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+.idea/
+.vscode/
+*.log
+
+# --- projektspezifisch ---
+*.reko

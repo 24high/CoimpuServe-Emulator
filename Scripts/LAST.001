@@ -1,0 +1,10 @@
+!
+!  LAST:
+!	Provides hook (after initializing port).
+!	Allows for special local handling to startup comm
+!
+!+V
+! "3.9.1"
+!-V
+
+exit %Success;

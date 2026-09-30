@@ -1,0 +1,67 @@
+!
+!  Copyright (c) 1996
+!  by CompuServe Incorporated, Columbus, Ohio
+!
+!  The information in this software is subject to change without
+!  notice and should not be construed as a commitment by CompuServe.
+!
+!  FT-Connect:
+!       Connect to France Telecom
+!	Success:  returns %Success
+!	Failure:  saves error msg in %FailureMsg and returns %Failure
+!
+!+V
+! "3.9.1"
+!-V
+
+CompuServe_NUA = "196282595";
+Tries = 5;
+twice_tried = %FALSE;
+on cancel goto Return_Cancel;
+
+show "Connecting to FT-Connect";
+wait until 20;
+send %CR;
+
+Wait_FTConnect:
+        if Tries = 0 goto FTConnect_Failure;
+	Tries = Tries - 1;
+
+	wait
+                "France"        goto Send_Address,
+                "TRANSPAC"      goto Send_Address,
+		"ERROR"		goto Resend_Address,
+		"LIB"		goto Resend_Address,
+                "CLR"           goto Resend_Address,
+                %mdm_Failure    goto FTConnect_Failure,
+		"COM"		goto Return_Success
+	until 80;
+
+	send %CR;
+        goto Wait_FTConnect;
+
+Resend_Address:
+	if twice_tried = %TRUE goto Cserve_NUA_Failure;
+	twice_tried = %TRUE;
+
+Send_Address:
+	wait until 20;
+	show "Sending CompuServe NUA...";
+	send CompuServe_NUA & %CR;
+        goto Wait_FTConnect;
+
+FTConnect_Failure:
+        define %FailureMsg = "FT-Connect not responding";
+	goto Return_Failure;
+
+Cserve_NUA_Failure:
+        define %FailureMsg = "FT-Connect not accepting CompuServe NUA";
+
+Return_Failure:
+	exit %Failure;
+
+Return_Cancel:
+	exit %Cancel;
+
+Return_Success:
+	exit %Success;

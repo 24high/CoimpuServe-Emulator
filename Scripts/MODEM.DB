@@ -1,0 +1,1073 @@
+[Version]
+Version=3.9.1 (09/23/96)
+
+[Modems]
+Hayes=Default
+Hayes (International)=Default International
+ISDN=ISDN
+3X WYSIWYF 396/514/628=3X
+Amberlogic Mistral=Amberlogic Mistral
+Amstrad PC Modem=Hayes
+Anchor 96E4=Anchor 96E4
+Apache V341-M=Rockwell
+Apache 1414I-M=Rockwell
+Apple Express Modem=Apple Express Modem
+Apple Powerbook 140=Apple Powerbook 140
+Apple Powerbook 170=Apple Powerbook 170
+Apple Power User=Apple Power User
+ATI 14400 ETC-Express Fax-Modem=ATI 14400 ETC
+ATI 300 Series Fax-Modem=Rockwell 3
+ATI 600 Series Fax-Modem=Rockwell 3
+ATI ETC Series Fax-Modem=ATI ETC Series Fax
+ATI Vigor Fax-Modem=ATI Vigor Fax-Modem
+AT&T Comsphere 3800/3800 Plus Series=AT&T3
+AT&T DataPort 14.4-FAX=AT&T2
+AT&T DataPort Express=AT&T2
+AT&T Dataport 2001=AT&T2
+AT&T KeepInTouch Card=AT&T2
+AT&T KeepInTouch Express Card (B1)=AT&T2
+AT&T KeepInTouch Express Card (B2)=AT&T4
+AT&T KeepInTouch Express Card 28.8=AT&T2
+AT&T DataPort Express V.34 (28.8)=AT&T2
+Best Data Smart One 96/24=Hayes
+Best Data Smart One 1442F=Smart1
+Best Data Smart One 1442FX=Smart2
+Best Data Smart One V.fast External=Smart2
+Best Data Smart One V.fast Internal=Smart1
+Best Data Smart One ACE 5000=Smart3
+Best Data SmartOne 336 Series Modems=Best Data
+Best Data SmartOne 2834 Series Modems=Best Data
+Boca FDV14I=Boca High Speed
+Boca M1440 Int/Ext=Boca High Speed
+Boca M144PA PCMCIA Modem=Boca High Speed
+Bocamodem M144EW=Boca M144EW
+Boca MV28K Int/Ext=Boca High Speed
+Boca PM1440 Pocket Modem=Boca High Speed
+BT V.32=BT V.32
+Calcom 9624F/9624VF=Hayes
+Calcom 1442F/1442EX=Calcom1
+Calcom 1442VF=Calcom2
+Calcom 2842F/2842EX=Calcom3
+Cardinal 9600/V32=Cardinal 9600/V32
+Cardinal MVP288XF=Cardinal MVP288XF 
+CMS=CMS
+COM1 MV216/MC215/MC216=COM1 MC216
+COM1 MC214/MC217=COM1 MC217
+Compaq Enhanced 14.4 Data + FAX=Rockwell 3
+Compaq Enhanced 9600 Data=Rockwell 3
+Compaq Enhanced 9600 Data + FAX=Rockwell 3
+Compaq Modem Advisor=Rockwell 3
+Compaq PCMCIA 14.4 Data + FAX=Rockwell 3
+Compaq SpeedPaq 144 (cellular)=Rockwell 3
+Compaq SpeedPaq 144/I=Rockwell 3
+Compaq SpeedPaq 144/P (cellular)=Rockwell 3
+Compudyne 9642/V32=Compudyne 9642/V32
+Creatix LC144/LC288 (France)=Creatix LC 144 FR
+Dataflex Comfax II=Rockwell
+Dataflex Quadcom=Dataflex Quadcom
+DFI Passport 14400=AT&T
+DFI Passport 28800=AT&T
+Digicom 9624 Series=Digicom1
+Digicom Connection Series=Digicom Connection Series
+Digicom Eagle=Digicom1
+Digicom Scout Series=Digicom Scout Series
+Digitan DS144FVM=Rockwell 3
+Digitan DS144-210=Rockwell 3
+Digitan DS144-310=Rockwell 3
+Digitan DS288FVM=Rockwell 3
+Digitan DS288-310=Rockwell 3
+DoveFax 144E 14.4/9.6=DovePro144
+DoveFax Pro 14.4/14.4=DovePro144
+Dowty Jaguar Quartet L=Dowty Jaguar Quartet L
+Dowty Mayze=Dowty Mayze
+Dowty Quantum 96=Dowty Quantum 96
+Dowty Quattro 96=Dowty Quattro 96 
+Dr. Neuhaus FURY 9601 TI=FURY 9601 TI
+Dr. Neuhaus FURY 14.4 TI=FURY CARD 14.4
+Dr. Neuhaus FURY CARD 14.4=FURY CARD 14.4
+Dr. Neuhaus FURY 19.2 TI=FURY CARD 14.4
+Dr. Neuhaus SMARTY 14.4 TI=SMARTY 14.4 TI
+Dr. Neuhaus SMARTY 19.2 TI=SMARTY 14.4 TI
+Dynalink=Dynalink
+ELISA 144V=ELISA144V
+ELSA MicroLink 14.4=ELSA MicroLink Standard
+ELSA MicroLink 24ooo/288oo=ELSA MicroLink Standard
+ELSA MicroLink 28.8TQ/TQV=ELSA MicroLink Standard
+ELSA MicroLink ISDN/PC=ELSA MicroLink ISDN Standard
+ELSA MicroLink ISDN/TD=ELSA MicroLink ISDN Standard
+ELSA MicroLink ISDN/TL=ELSA MicroLink ISDN Standard
+ELSA MicroLink ISDN/TLpro=ELSA MicroLink ISDN Standard
+E-Tech Bullet 100E=E-Tech Specific
+E-Tech Bullet E288MX=E-Tech Stand2
+E-Tech Bullet E1414MX=E-Tech Specific
+E-Tech UFOMate P1414MX=E-Tech Specific
+E-Tech Bullet PC288MX=E-Tech Stand2
+E-Tech Bullet PC1414MX=E-Tech Specific
+E-Tech Bullet PC1414UX=E-Tech Stand1
+E-Tech Bullet PCMCIA C1414AX=E-Tech Specific
+E-Tech Bullet PCMCIA C1414CX=E-Tech Stand3
+E-Tech Bullet PCMCIA C9624RX=Hayes
+Euro ViVa 14.4eFax/2442eFax (France)=Euro ViVa FR
+Galaxy Pioneer V.22/42=Galaxy Pioneer V.22/42
+Gateway 2000 Telepath=Gateway 2000 Telepath
+Gateway 2000 Telepath II=Gateway 2000 Telepath II
+Gateway 2000 Telepath PCMCIA=Gateway 2000 Telepath PCMCIA
+Gateway 2000 Nomad 9600SR=Gateway 2000 Nomad 9600SR
+Global Village Gold II=GV TelePort
+Global Village Platinum=GV Platinum
+Global Village PowerPort Bronze=GV Low Speed
+Global Village PowerPort Gold/Silver=GV PowerPort
+Global Village PowerPort Mercury=GV Mercury
+Global Village TelePort Bronze=GV Low Speed
+Global Village TelePort Gold/Silver=GV TelePort
+Global Village TelePort Mercury=GV TelePort
+GVC SM-9600V.42bis=GVC HiSpeed1
+GVC FM-9648=Hayes
+GVC FM-9696=Hayes
+GVC FM-9696V=GVC HiSpeed1
+GVC FM-14400 PCMCIA=Rockwell 3
+GVC GM-14400=GVC HiSpeed1
+GVC GM-28800=GVC HiSpeed1
+Hayes Compatible (default)=Default
+Hayes Compatible (alternate)=Hayes Alternate
+Hayes V-Series (all)=Hayes V-Series
+Hayes Optima 96/Ultra 96=Hayes Optima/Ultra
+Hayes Optima 144/Ultra 144=Hayes Optima/Ultra
+Hayes Accura 144 + Fax144=Hayes Accura 144
+IBM ThinkPad 755CE/CSE/CD/CDV/CV/CX=Mwave
+IBM ThinkPad 760C/CD=Mwave
+IBM ThinkPad 530CS=Mwave
+IBM Aptiva M40/M50=Mwave
+IBM Multimedia Modem=Mwave
+Info Runner VP9624=Info Runner VP9624
+Intel SatisFAXtion Modem/100=Intel SatisFAXtion 100
+Intel SatisFAXtion Modem/200=Intel Standard
+Intel SatisFAXtion Modem/400=Intel Standard
+Intel SatisFAXtion Modem/400c=Intel Standard
+Intel 14.4EX Modem=Intel Standard
+Intel 144e Faxmodem=Intel Standard
+Intel 144i Faxmodem=Intel Standard
+Intel PCMCIA Faxmodem 9600/9600=Intel PCMCIA
+Intel PCMCIA Faxmodem 14.4/14.4=Intel PCMCIA
+Intertex IX PCMCIA 28800=Intertex
+ISDN=ISDN 
+Lasat Unique 144 Lite=Lasat Unique 144 Lite
+LCE 144/144P+/145P=LCE 144
+LightCom 14.4F=LightCom 14.4F
+Martignoni Modems=Martignoni Modems
+Martignoni SpiderMan=Martignoni SpiderMan
+Master Systems Turbo=Hayes
+Megahertz C596FM/Z396FM/IC196FM=Megahertz AT&T
+Megahertz P2144(AA bat.)=Megahertz AT&T
+Megahertz P2144(9V)=Megahertz Rockwell
+Megahertz P224FMV(AA)/T324FM/C524FM=Megahertz Sierra
+Megahertz P296FMV(AA bat.)/T396FM=Megahertz AT&T
+Megahertz P296FMV(9V)=Megahertz Rockwell
+Megahertz PCMCIA CC324FM/XJ124FM=Megahertz Rockwell
+Megahertz PCMCIA CC3144/XJ1144=Megahertz Rockwell
+Megahertz T3144/C5144/Z3144=Megahertz AT&T
+Megahertz Z324FM/IC124FM/TX324FM=Megahertz Sierra
+Microcom QX4232hs=Microcom QX4232hs
+Microcom QX4232 BIS=Microcom QX4232 BIS
+Miracom Courier HST=Miracom Courier HST
+Motorola SURFR=Motorola1
+Motorola SURFR (cellular mode)=Motorola2
+Motorola Lifestyle/Power=Motorola1
+Motorola Power (cellular mode)=Motorola2
+Motorola Pro/Online=Motorola1
+Multi-Tech MT932 Series=Multi-Tech
+Multi-Tech MT1432 Series=Multi-Tech
+Multi-Tech MT1932 Series=Multi-Tech
+Multi-Tech MultiModem Series II=Multi-Tech
+Multi-Tech MultiModemZDX MT1932ZDX=Multi-Tech MT 1932ZDX
+Mwave Modem (any vendor)=Mwave 
+National Semiconductor TyIN 2000=TyIN 2000
+National Semiconductor TyIN 4000=TyIN 2000
+NEC Laptop=Nec Laptop
+Nokia Cellular Data Card=Nokia Cellular
+Nokia PCMCIA GSM Datacard 9.600=Nokia PCMCIA96
+NovaFax 14400=NovaFax 14400
+Okitel 9600=Okitel 9600
+Olicom Poche 14.4/Olitec 14.4=Olicom Poche 144
+Pace=Pace
+Pace Eurolink=Pace Eurolink
+Pace Linnet FX=Pace Linnet FX     
+Pace Linnet V.32 Quad=Pace Linnet V.32 Quad
+Pace Microlin=Pace Microlin
+Pace Mobifax=Pace Mobifax
+Pace V.32=Pace V.32
+Practical Periph. PM 9600FXMT=Practical PM 14400
+Practical Periph. PM 9600SA=Practical PM 9600SA
+Practical Periph. PC288LCD=Practical PM 14400
+Practical Periph. PC288SA=Practical PM 14400
+Practical Periph. PM 14400FXMT=Practical PM 14400
+Practical Periph. PM 14400FXSA=Practical PM 14400
+Practical Periph. PM288MT II V.34=Practical PM 288
+Practical Periph. PM144MT II=Practical PM 288
+Practical Periph. PC288 V34 with LCD=Practical PM 288
+Prometheus Promodem 144e=Rockwell 3
+Prometheus Promodem 144i=Rockwell 3
+Prometheus Linelink 144e=Rockwell 3
+Prometheus Performanz 144e=Rockwell 3
+Prometheus Ultima Home Office=AT&T
+Prometheus Home Office w/Speakerphone=Rockwell 3
+Prometheus ProModem 288e=Rockwell 3
+Prometheus ProModem 288i=Rockwell 3
+Psion Dacom Quad=Psion Dacom Quad
+Quaternaire V32 Bis=Quaternaire V32 Bis
+Quickcom V.32=Quickcom V.32
+Quicktel Zeba 9600 HV/XV=Quicktel Rockwell
+Quicktel Zeba 9600 LH/LX=Quicktel Standard
+Quicktel Zeba 9624 HV/XV=Quicktel Rockwell
+Quicktel Zeba 9696 HV/XV=Quicktel Rockwell
+Quicktel Zeba 1414 HV/XV=Quicktel Rockwell
+Quicktel Zeba 9624LP, Pocket=Quicktel Standard
+Racal Maxam V+=Racal Maxam V+
+Reveal PM500/700/750/VM500/CM288=Rockwell 3
+Reveal PM700 (AT&T)=Rockwell 3
+Reveal PM525/575/CM144=Reveal Cirrus
+Reveal PM600=AT&T
+Reveal PM800=AT&T
+RPI V1=RPIV1
+RPI V2=RPIV2
+Shiva=Shiva
+SupraCOMcard 144=SupraFAXModem 
+SupraFAXModem Plus=SupraFAXModem
+SupraFAXModem Plus (Mac)=SupraFAXModem (Mac)
+SupraFAXModem V.32(bis)/144LC=SupraFAXModem
+SupraFAXModem V.32(bis)/144LC (Mac)=SupraFAXModem (Mac)
+SupraFAXModem 144i=SupraFAXModem
+SupraFAXModem 144PB=SupraFAXModem (Mac)
+SupraFAXModem 288/288i/288PB=SupraFAXModem
+Tandata TM500=Tandata TM500
+Tandy 25-3532=Tandy 25-3532
+TDK DF2496=Default
+TDK DF1414=TDK 14.4
+TDK DF2814=TDK 28.8
+TDK DF2814V=TDK 28.8
+TDK DF2814C=TDK 28.8
+TDK Systems DF1414=TDK DF1414
+TDK Systems DF2814=TDK DF2814
+Telebit T1000=Telebit T1000
+Telebit T1600=Telebit T1600
+Telebit T2500=Telebit T2500
+Telebit Other=Telebit Other
+Telebit Trailblazer Plus=Telebit Trailblazer Plus
+Tornado SuperModem 14400=AT&T
+Tornado SuperModem 28800=Tornado 28.8
+Toshiba 1600=AddX4
+Toshiba Tecra 720CDT / 710 CDT=Toshiba 720
+Toshiba v.34 ISA=Toshiba v.34
+Tricom Business Administrator=Tricom Business
+Tricom Tempest Quin=Tricom Tempest Quin
+Tricom Tornado 5/42=Tricom Tornado
+Tricom Tornado 12/42=Tricom Tornado 12/42
+Twincom 96/42i=Twincom 96/42i
+U.S. Robotics, Courier 14,400 Modems=USR Sportster 14.4
+U.S. Robotics, Courier 28,800 Modems=USR Sportster 28.8
+U.S. Robotics, Sportster 14,400 Modems=USR Sportster 14.4
+U.S. Robotics, Sportster 28,800 Modems=USR Sportster 28.8
+U.S. Robotics, Courier V.32terbo Modems=USR Sportster 14.4
+UST 9600=UST 9600
+Viva 2442e/2496ef=Viva Rockwell
+Viva 2442if=Motorola2
+Viva 9642e/9642i=Viva Rockwell
+Viva 14.4K/FAX=Viva Rockwell
+Viva 14.4i/FAX=Viva Rockwell
+Vmodem=Vmodem
+Wang=Wang
+Watford Electronics Xlink 144E (PC)=Watford Xlink (PC)
+Watford Electronics Xlink 144E (Mac)=Watford Xlink (Mac)
+Worldport 24/96=Hayes
+WS3000 II=WS3000 II
+Xircom CEM 33.6=Xircom
+Xircom CreditCard Modem 33.6=Xircom
+Xircom CEM 28.8=Xircom
+Xircom CreditCard Modem 28=Xircom
+Xircom CEM II (19.2)=Xircom
+Xircom CEM (19.2)=Xircom Zenith Quad=Zenith Quad
+ZIFF 144=ELSA MicroLink Standard
+Zoltrix FM-288SE(V.34)=Zoltrix 1
+Zoltrix FM-288SI(V.34)=Zoltrix 1
+Zoltrix FM-PCM144=Zoltrix PCMCIA
+Zoom 96/24 Fax Modem=AddX4&F
+Zoom 96/24 V.42bis Fax Modem=Rockwell
+Zoom V.32=Rockwell
+Zoom V.32bis (14.4)=Rockwell
+Zoom PKT 14.4 Pocket=Rockwell
+Zoom PBK 14.4=Rockwell
+ZyXEL U-Series Modems=ZyXEL U-Series Modems
+Other=Default
+
+[Default]
+Init=ATS0=0 Q0 V1 &C1&D2^M
+Init2=ATS0=0 Q0 V1 &C1&D2^M
+Prefix=AT
+Suffix=^M
+Tone=DT
+Pulse=DP
+Reset=&F
+HangUp=H0
+Escape=+++
+Ack=OK
+Success=CONNECT
+Failure=NO CARRIER
+
+[Default International]
+Init=ATS0=0 X3 Q0 V1 &C1&D2^M
+Init2=ATS0=0 X3 Q0 V1 &C1&D2^M
+Prefix=AT
+Suffix=^M
+Tone=DT
+Pulse=DP
+Reset=&F
+HangUp=H0
+Escape=+++
+Ack=OK
+Success=CONNECT
+Failure=NO CARRIER
+
+[ISDN]
+Init=ATE1V1Q0&C1&D2X2^M
+Init2=ATE1V1Q0&C1&D2X2^M
+Prefix=AT
+Suffix=^M
+Tone=D
+Pulse=D
+Reset=Z
+HangUp=H0
+Escape=+++
+Ack=OK
+Success=CONNECT
+Failure=NO CARRIER
+
+[3X]
+Init=ATS0=0 &D2\N0^M
+Econ=\N3%C0
+Dcon=\N3%C3
+
+[AddX4]
+Init=ATS0=0 Q0 V1 X4^M
+Reset=Z
+
+[AddX4&F]
+Init=ATS0=0 Q0 V1 &C1&D2X4^M
+
+[AddX1]
+Init=ATS0=0 Q0 V1 X1^M
+Reset=Z
+
+[Amberlogic Mistral]
+Init=ATS0=0 Q0V1 F7 N0 &E0 &K5^M
+Reset=Z
+
+[Anchor 96E4]
+Init=ATS0=0 Q0 V1 X4\N3\V1%C0\Q3&C1&D2~~^M
+
+[Apple Express Modem]
+Init=ATS0=0 Q0 V1 &Q0^M
+Econ=&Q5%C0
+Dcon=&Q5
+
+[Apple Powerbook 140]
+Init=ATS0=0 Q0 V1 X4 &Q0 N1 S37=6^M
+Reset=Z
+
+[Apple Powerbook 170]
+Init=ATS0=0 Q0 V1 &C1&K4 W1^M
+
+[Apple Power User]
+Init=ATS0=0 Q0 V1 E1B0X4 &Q0 N1 S37=6^M
+Reset=Z
+
+[ATI 14400 ETC]
+Init=ATS0=0 Q0 V1 &C1&D2&Q6&K4^M
+Econ=&Q5%C0
+Dcon=&Q5%C1
+
+[ATI ETC Series Fax]
+Init=ATS0=0 Q0 V1 &C1&D2&Q0&K4&B1^M
+Econ=&Q6&U0
+Dcon=&Q6&U1
+
+[ATI Vigor Fax-Modem]
+Init=ATS0=0 Q0 V1 &C1&D2&Q0&K4^M
+Econ=&Q6&U0
+Dcon=&Q6&U1
+
+[AT&T]
+Init=ATS0=0 Q0 V1 &C1&D2\N0\Q1^M
+Econ=\N3%C0
+Dcon=\N3%C1
+
+[AT&T2]
+Init=ATS0=0 Q0 V1 &C1&D2\N0\Q1^M
+Econ=\N7%C0
+Dcon=\N7%C1
+
+[AT&T3]
+Init=ATS0=0 Q0 V1 &C1&D2\N0\Q1^M
+Econ=\N5%C0"H0
+Dcon=\N5%C1"H3
+
+[AT&T4]
+Init=ATS0=0 Q0 V1 &C1&D2\N0\Q1^M
+Econ=\N3%C0"H0
+Dcon=\N3%C1"H3
+
+[Best Data 2834FX]
+Init=ATS0=0 Q0 V1 &C1&D2 &Q5 &K4^M
+Econ=&Q5%C0
+Dcon=&Q5%C2
+
+[Best Data]
+Init=AT&F&K4&C1&D2L3S11=60S95=3^M
+Reset=&F
+Econ=&Q5
+Dcon=&Q5
+
+[Boca High Speed]
+Init=ATS0=0 Q0 V1 &Q0&K4^M
+Econ=&Q5%C0
+Dcon=&Q5
+
+[Boca M144EW]
+Init=ATS0=0 Q0 V1 &C1&D2 &Q5 &K4 \N3 S46=136^M
+Econ=&Q5S46=136
+Dcon=&Q5S46=138
+
+[BT V.32]
+Init=ATS0=0 Q0 V1 &C1&D2E1&EO&K0&M^M
+Reset=Z
+
+[Calcom1]
+Init=ATS0=0 Q0 V1 &C1 &D2 \N1&K4^M
+Econ=\N3%C0
+Dcon=\N3%C1
+
+[Calcom2]
+Init=ATS0=0 Q0 V1 &C1&D2 \N1\G1^M
+Econ=\N3%C0
+Dcon=\N3%C1
+
+[Calcom3]
+Init=ATS0=0 Q0 V1 &C1&D2 S95=255 \N1&K4^M
+Econ=\N3%C0
+Dcon=\N3%C1
+
+[Cardinal 9600/V32]
+Init=ATS0=0 Q0 V1 &C1&D2 &M0^M
+
+[Cardinal MVP288XF]
+Init=ATS0=0 Q0 V1 &C1&D2 &Q5 &K4 \N3 %C0^M
+Econ=\N3%C0
+Dcon=\N3%C2
+
+[CMS]
+Init=AT\N1 S0=0 Q0 V1^M
+
+[COM1 MC216]
+Init=ATS0=0 Q0 V1 &C1&D2 \N0^M
+Econ=\N7%C0
+Dcon=\N7%C1
+
+[COM1 MC217]
+Init=ATS0=0 Q0 V1 &C1&D2 &K4\N0^M
+Econ=\N3%C0
+Dcon=\N3%C3
+
+[Compudyne 9642/V32]
+Init=ATS0=0 Q0 V1 &Q0 &C1&D2^M
+
+[Creatix LC 144 FR]
+Init=ATS0=0 X4 \N0^M
+Reset=&F0
+Econ=\N3%C0
+Dcon=\N3%C3
+HangUp=H
+
+[Dataflex Quadcom]
+Init=ATS0=0 Q0 V1 &C1&D2 S37=59\N0\Q1^M
+Econ=\N3%C0
+Dcon=\N3
+
+[Digicom1]
+Init=ATS0=0 Q0 V1 &C1&D2*S1*E0*F2^M
+Econ=*E5
+Dcon=*E9
+
+[Digicom Connection Series]
+Init=ATS0=0 Q0 V1 \N0&K4^M
+Econ=\N5%C0
+Dcon=\N5
+
+[Digicom Scout Series]
+Init=ATS0=0 Q0 V1 &C1&D2*E0*F2^M
+Econ=*E5
+Dcon=*E9
+
+[DovePro144]
+Init=ATS0=0 Q0 V1 &D2*E0^M
+Reset=Z
+Econ=&Q5%C0
+Dcon=&Q5
+
+[Dowty Jaguar Quartet L]
+Init=ATS0=0 Q0 V1 E1^M
+
+[Dowty Quantum 96]
+Init=ATS0=0 Q0 V1 &E0 %C0 S7=60^M
+
+[Dynalink]
+Init=ATS0=0 Q0 V1 B0^M
+
+[ELISA144V]
+Init=ATS0=0 \N0^M
+Econ=\N3%C0
+Dcon=\N3%C3
+
+[ELSA MicroLink Standard]
+Init=ATS0=0 %C0 \N0^M
+Econ=\N3%C0
+Dcon=\N3%C3
+
+[ELSA MicroLink ISDN Standard]
+Init=ATS0=0 %G1 %B9600 \N0^M
+
+[E-Tech Specific]
+Init=ATS0=0 Q0 V1 &C1 &D2 $F0 $E0^M
+Reset=Z
+Econ=$E3$C0
+Dcon=$E3$C1
+
+[E-Tech Stand1]
+Init=ATS0=0 Q0 V1 &C1&D2 &K4 \N0^M
+Reset=Z
+Econ=\N5%C0
+Dcon=\N5%C1
+
+[E-Tech Stand2]
+Init=ATS0=0 Q0 V1 &C1&D2 &K4 \N0^M
+Reset=Z
+Econ=\N2%C0
+Dcon=%C3
+
+[E-Tech Stand3]
+Init=AT&F &C1 &D2 S0=0 \Q1 \N0 %C0^M
+Econ=\N3
+Dcon=%C1
+
+[Euro ViVa FR]
+Init=AT\N0^M
+Econ=\N3%C0
+Dcon=\N3%C3
+
+[FURY 9601 TI]
+Init=AT&F^M~~~~ATB15&C1&D2\N3\Q3\J0^M
+Econ=\N3%C0\Q3
+Dcon=\N3%C1
+
+[FURY CARD 14.4]
+Init=AT&F^M~~~~ATB99&C1&D2\N6\Q3\J0\C1^M
+Econ=\N6%C0\Q3
+Dcon=\N6%C1
+
+[Galaxy Pioneer V.22/42]
+Init=ATS0=0 Q0 V1 X4\N0&C1&D2^M
+
+[Gateway 2000 Telepath]
+Init=ATS0=0 Q0 V1 &Q6&C1&D2S7=60S11=55S95=3 &K4^M
+Econ=&Q5S46=136
+Dcon=&Q5
+
+[Gateway 2000 Telepath II]
+Init2=ATS0=0 Q0 V1 &C1&D2&B1^M
+Init=ATS0=0 Q0 V1 &M0&A3&B1&H2&R1X4S11=55^M
+Econ=&M4&K0
+Dcon=&M4
+
+[Gateway 2000 Telepath PCMCIA]
+Init=ATS0=0 Q0 V1 &Q6&C1&D2%E1S7=60S11=55S95=3&K4^M
+Econ=&Q5S46=136
+Dcon=&Q5
+
+[Gateway 2000 24/96 PCMCIA]
+Init=ATS0=0 Q0 V1 &Q6&C1&D2S7=60S11=55S95=3&K4^M
+Econ=&Q5S46=136
+Dcon=&Q5
+
+[Gateway 2000 Nomad 9600SR]
+Init=ATS0=0 Q0 V1 &C1&D2\N0W2S7=60S11=55 \Q1^M
+Econ=\N7%C0
+Dcon=\N7
+
+[GV Low Speed]
+Init=ATS0=0 Q0 V1 &C1&D2X1^M
+
+[GV Mercury]
+Init=ATS0=0 Q0 V1 &C1&D2\V1\J0\N0\Q1X1^M
+Econ=\N3%C0
+Dcon=\N3
+
+[GV Platinum]
+Init=ATS0=0 Q0 V1 &C1&D2 \N0&K4^M
+Econ=\N3"H0%C0
+Dcon=\N3"H3
+
+[GV PowerPort]
+Init=ATS0=0 Q0 V1 &C1&D2\V1\J0\N0\Q1X1^M
+Econ=\N7%C0
+Dcon=\N7%C1
+
+[GV TelePort]
+Init=ATS0=0 Q0 V1 &C1&D2 \N0\Q1^M
+Econ=\N3%C0
+Dcon=\N3"H3
+
+[GVC HiSpeed1]
+Init=ATS0=0 Q0 V1 &C1&D2 \N0\Q1^M
+Econ=\N6%C0
+Dcon=\N6
+
+[Hayes Alternate]
+Init=ATS0=0 Q0 V1^M
+Reset=Z
+
+[Hayes V-Series]
+Init=ATS0=0 Q0 V1 &C1&D2&Q0&K4^M
+Econ=&Q5S46=0
+Dcon=&Q5
+
+[Hayes Optima/Ultra]
+Init=ATS0=0 Q0 V1 &C1&D2&Q0&K4^M
+Econ=&Q5S46=136
+Dcon=&Q5
+
+[Hayes Accura 144]
+Init=ATS0=0 Q0 V1 &C1&D2 &Q5 &K4^M
+Econ=&Q5S46=136
+Dcon=&Q5S46=138
+
+[Info Runner VP9624]
+Init=ATS0=0 Q0 V1 %C0&C1&D2^M
+
+[Intel SatisFAXtion 100]
+Init=ATS0=0 Q0 V1 &C1^M
+
+[Intel Standard]
+Init=ATS0=0 Q0 V1 \N0\Q1^M
+Econ=\N3"H0%C0
+Dcon=\N3
+
+[Intel PCMCIA]
+Init=ATS0=0 Q0 V1 \N0\Q1^M
+Econ=\N3%C0
+Dcon=\N3
+
+[Intertex]
+Init=ATS0=0 Q0 V1 &C1&D2 \N0W2\Q1^M
+Econ=\N3%C0
+Dcon=\N3%C1
+
+[Lasat Unique 144 Lite]
+Init=ATS0=0 Q0 V1 &C1&D2 \N0^M
+Econ=\N3%C0
+Dcon=\N3
+
+[LCE 144]
+Init=AT\N0F0&K4^M
+Reset=&F0
+Econ=\N6%C0
+Dcon=\N6%C3
+
+[LightCom 14.4F]
+Init=ATS0=0 Q0 V1 &C1&D2%C0^M
+
+[Martignoni Modems]
+Init=AT&FS0=0 &D2^M
+Econ=$E3
+Dcon=$C1
+
+[Martignoni SpiderMan]
+Init=AT&FS0=0 &D2^M
+Econ=\N7
+Dcon=\N7%C1
+
+[Megahertz AT&T]
+Init=ATS0=0 Q0 V1 &C1&D2\V1\G0\N0\Q1\J0W2^M
+Econ=\N7%C0
+Dcon=\N7%C1
+
+[Megahertz Rockwell]
+Init=ATS0=0 Q0 V1 &C1&D2&Q0&K4&S1W2S95=18^M
+Econ=&Q5%C0
+Dcon=&Q5
+
+[Megahertz Sierra]
+Init=ATS0=0 Q0 V1 &C1&D2\V1\G0\N0\Q1\J0W2^M
+Econ=\N3%C0
+Dcon=\N3
+
+[Microcom QX4232hs]
+Init=ATS0=0 Q0 V1 &C1&D2&M0%C0^M
+
+[Microcom QX4232 BIS]
+Init=ATS0=0 Q0 V1 &C1&D2&M0%C0^M
+Econ=\N3%C0
+Dcon=\N3%C2
+
+[Miracom Courier HST]
+Init2=ATS0=0 Q0 V1 &C1&D2&B1^M
+Init=ATS0=0 Q0 V1 &C1&D2S7=58 X6&B1&H1&R2^M
+
+[Motorola1]
+Init=ATS0=0 Q0 V1 &C1&D2\N0\Q1^M
+Econ=&F\Q1%C0
+Dcon=&F\Q1%C1
+
+[Motorola2]
+Init=ATS0=0 Q0 V1 &C1&D2\N0\Q1^M
+Reset=&F1
+Econ=&F1\Q1%C0
+Dcon=&F1\Q1%C1
+
+[Multi-Tech]
+Init=ATS0=0 Q0 V1 &C1&D2 X4&E0&E14&E5$BA0E1S7=60^M
+Econ=&E1&E14
+Dcon=&E1&E15
+
+[Multi-Tech MT 1932ZDX]
+Init=ATS0=0 Q0 V1 &C1&D2 X4& &E1 &E14 &E5$BA0E1S7=60^M
+Econ=&E1&E14
+Dcon=&E1&E15
+
+[Mwave]
+Init=&F
+Reset=Z2
+Econ=\N7
+Dcon=%C1H3
+
+[NEC Laptop]
+Init=ATS0=0 Q0 V1 &C1&D2\K0\Q1%C0^M
+
+[Nokia Cellular]
+Init=ATS0=0 Q0 V1 S7=60 S10=100 S34=1 S35=6^M
+
+[Nokia PCMCIA24]
+Init=ATS0=0 Q0 V1 &C1&D2 S35=3^M
+
+[Nokia PCMCIA96]
+Init=ATS0=0 Q0 V1 &C1&D2 S35=6^M
+
+[NovaFax 14400]
+Init=ATS0=0 Q0 V1 &C1&D2 \N0^M
+Econ=\N3%C0
+Dcon=\N3%C3
+
+[Okitel 9600]
+Init=ATS0=0 Q0 V1 &C1&D2\V1\N3X4&B0&K0S27=128^M
+
+[Olicom Poche 144]
+Init=ATX1 \N0 &R1&K4^M
+Econ=\N3&Q5%C0
+Dcon=\N3&Q5%C3
+
+[Pace]
+Init=ATS0=0 Q0 V1 E1 S53=2^M
+Reset=Z
+
+[Pace Eurolink]
+Init=ATS0=0 Q0 V1 E1 S53=2^M
+Reset=
+
+[Pace Mobifax]
+Init=ATS0=0 Q0 V1 &C1&D2 +H0^M
+
+[Pace V.32]
+Init=ATS0=0 Q0 V1 &C1&D2 &K2 \P0^M
+
+[Pace Linnet V.32 Quad]
+Init=ATS0=0 Q0 V1 &C1&D2&K4 \P1 F6^M
+
+[Pace Linnet FX]
+Init=ATS0=0 Q0 V1 &C1&D2^M
+
+[Pace Microlin]
+Init=ATS0=0 Q0 V1 &C1&D2\N0^M
+Econ=\N3%C0
+Dcon=\N3%C1
+
+[Practical PM 1200]
+Init=AT Z ^M
+Reset=Z
+
+[Practical PM 9600SA]
+Init=ATS0=0 Q0 V1 &C1&D2&Q0&K4^M
+Econ=&Q5S46=0
+Dcon=&Q5
+
+[Practical PM 14400]
+Init=ATS0=0 Q0 V1 &Q0&K4^M
+Reset=&F1
+Econ=&Q5S46=0
+Dcon=&Q5
+
+[Practical PM 288]
+Init=ATS0=0 Q0 V1 &C1&D2 &Q5 &K3 S46=0^M
+Reset=&F
+Econ=&Q5S46=0
+Dcon=&Q5S46=2
+
+[Psion Dacom Quad]
+Init=ATB0 F3 &K1 &C1&D2V1E1Q0^M
+
+[Quaternaire V32 Bis]
+Init=AT&F\N0^M
+Reset=Z
+Econ=\N3%C0
+Dcon=\N6%C1
+
+[Quickcom V.32]
+Init=ATS0=0 Q0 V1 *E0*F1^M
+
+[Quicktel Standard]
+Init=ATS0=0 Q0 V1 &C1&D2E1L1X4S7=60^M
+
+[Quicktel Rockwell]
+Init=ATS0=0 Q0 V1 &C1&D2E1L1X4S7=60\N1^M
+Econ=\N3%C0
+Dcon=\N3
+
+[Racal Maxam V+]
+Init=ATS0=0 Q0 V1 &E0 \C4 &C1&D2X1^M
+
+[Reveal Cirrus]
+Init=ATS0=0 Q0 V1 &C1&D2 \N0\J0\Q3\G1^M
+Econ=\N3%C0
+Dcon=\N3%C1
+
+[Rockwell]
+Init=ATS0=0 Q0 V1 &C1&D2&Q0&K4^M
+Econ=&Q5%C0
+DCON=&Q5%C1
+
+[Rockwell 2]
+Init=ATS0=0 Q0 V1 &C1&D2\N0&K4^M
+Econ=\N7%C0
+Dcon=\N7
+
+[Rockwell 3]
+Init=ATS0=0 Q0 V1 &C1&D2 \N0&K4^M
+Econ=\N3%C0
+Dcon=\N3%C1
+
+[RPIV1]
+Init=ATS0=0 Q0 V1 &C1&D2 &Q6 &K3^M
+
+[RPIV2]
+Init=ATS0=0 Q0 V1 &C1&D2 &Q0 &K3^M
+Econ=&Q6S46=136
+
+[Shiva]
+Init=ATS0=0 Q0 V1 &M0&C1&D2^M
+
+[Smart1]
+Init=ATS0=0 Q0 V1 &C1&D2 S11=55\N0&K4^M
+Econ=&Q5%C0
+Dcon=&Q5
+
+[Smart2]
+Init=ATS0=0 Q0 V1 &C1&D2\N0&K4^M
+Econ=&Q5%M0
+Dcon=&Q5
+
+[Smart3]
+Init=ATS0=0 Q0 V1 &C1&D2 \N0^M
+Econ=\N7%C0"H0
+Dcon=\N7%C1"H3
+
+[SMARTY 24 PC]
+Init=AT&F3^M
+Econ=&Q5S46=136\Q3%C0
+Dcon=&Q5S46=138%C1
+
+[SMARTY 24 TI]
+Init=AT&F3^M
+Econ=&Q5S46=136\Q3%C0
+Dcon=&Q5S46=138%C1
+
+[SMARTY 14.4 TI]
+Init=AT&F^M~~~~ATB99&C1&D2\N6\Q3\J0^M
+Econ=\N6%C0\Q3
+Dcon=\N6%C1
+
+[SupraFAXModem]
+Init=ATS0=0 Q0 V1 \N0&K4^M
+Reset=&F2
+Econ=\N3%C0
+Dcon=\N3
+
+[SupraFAXModem (Mac)]
+Init=ATS0=0 Q0 V1 &C1&D2\N0&K4^M
+Reset=&F1
+Econ=\N3%C0
+Dcon=\N3
+
+[Swan 24/96 Fax Modem]
+Init=ATS0=0 Q0 V1 \N0^M
+Reset=Z
+
+[Tandata TM500]
+Init=ATS0=0 Q0 V1 &C1&D2E1X1^M
+Reset=Z
+
+[Tandy 25-3532]
+Init=ATS0=0 Q0 V1 &C1&D2-K0 &K4 \N0 %C0^M
+Reset=Z
+
+[TDK 14.4]
+Init=ATS0=0 Q0 V1 &C1&D2\N0\Q1^M
+Econ=\N3%C0
+Dcon=\N3%C3
+
+[TDK 28.8]
+Init=ATS0=0 Q0 V1 &C1&D2\N0&K4^M
+Econ=\N3%C0"H0
+Dcon=\N3%C1"H3
+
+[TDK DF1414]
+Init2=AT&F %C0 %H0 (E1 S51=9^M
+Init=AT&F (E1 S51=9^M
+Reset=&F
+
+[TDK DF2814]
+Init2=AT&F %C0 -K- :T42=4^M
+Init=AT&F :T42=4^M
+Reset=&F
+
+[Telebit T1000]
+Init=ATS0=0 Q0 V1 &C1&D2&Q0&K4^M
+Reset=Z
+
+[Telebit T1600]
+Init=ATS0=0 Q0 V1 &C1&D2S180=0^M
+
+[Telebit T2500]
+Init=ATS0=0 Q0 V1 &C1&D2S58=3 S95=0X4^M
+Tone=S93=8 DT
+
+[Telebit Other]
+Init=ATS0=0 Q0 V1 &C1&D2S180=0^M
+
+[Telebit Trailblazer Plus]
+Init=ATS0=0 Q0 V1 &C1&D2S63=2 S95=0 S96=0 S97=0 S98=0 X4^M
+
+[Tornado 28.8]
+Init=ATS0=0 Q0 V1 &C1&D2&Q0&K4^M
+Econ=&Q5S46=136
+Dcon=&Q5S46=138
+
+[Toshiba 720]
+Init=AT&F E0 &C1&D2 V1 \V1^M
+
+[Toshiba v.34]
+Init2=ATS0=0 Q0 V1 &C1&D2 \Q1 %C0 \N0^M
+Init=AT&F \Q3 %C1 \N3
+Reset=&F
+Econ=\N3
+Dcon=%C1
+
+[Tricom Business]
+Init=ATS0=0 Q0V1 &C1&D2X1^M
+
+[Tricom Tempest Quin]
+Init=ATS0=0 Q0V1&C1&D2E1^M
+
+[Tricom Tornado]
+Init=ATS0=0 Q0 V1 &C1&D2\N2\J0\V1\Q3^M
+
+[Tricom Tornado 12/42]
+Init=ATS0=0 Q0 V1 &C1&D2%C0\N4^M
+
+[Twincom 24/96 Fax]
+Init=ATS0=0 Q0 V1 &C1&D2&Q0^M
+
+[Twincom 96/42i]
+Init=ATS0=0 Q0 V1 &C1&D2\N0&K4^M
+Reset=Z
+
+[TyIN 2000]
+Init=ATS0=0 Q0 V1E1 &C1&D2\N0&K1;+FCLASS=0^M
+Econ=\N6%C0
+Dcon=\N6
+
+[USR Sportster 14.4]
+Init2=ATS0=0 Q0 V1 &C1&D2&B1^M
+Init=AT&F&B1&H2&R1&I2&C1&D2S0=0E0Q0V1X4&M0^M
+Econ=&M4
+Dcon=&K1
+
+[USR Sportster 28.8]
+Init2=ATS0=0 Q0 V1 &C1&D2&B1^M
+Init=AT&F1&H2&R1&I2&M0S54=0S55=0S56=0^M
+Econ=&M4
+Dcon=&K1
+
+[UST 9600]
+Init=ATS0=0 Q0 V1 &C1&D2B0&A3&B1&K3&N0^M
+
+[Viva Rockwell]
+Init=ATS0=0 Q0 V1 &C1&D2N0\N0&K4^M
+Econ=&Q5%C0
+Dcon=&Q5
+
+[Vmodem]
+Init=ATZ^M
+Reset=Z
+
+[Wang]
+Init=ATS0=0 Q0 V1 &C1&D2&M0^M
+Reset=Z
+
+[Watford Xlink (PC)]
+Init=ATS0=0 Q0 V1 &C1&D2 S6=4 B0X4&P1\J0\Q1^M
+Reset=&F1
+Econ=\N3%C0
+Dcon=\N3%C1
+
+[Watford Xlink (Mac)]
+Init=ATS0=0 Q0 V1 &C1&D0 S6=4 B0X4&P1\J0\Q1^M
+Reset=&F3
+Econ=\N3%C0
+Dcon=\N3%C1
+
+[WS3000 II]
+Init=ATS0=0 Q0 V1 &C1&D2X5 &I1 %C0^M
+Reset=Z
+
+[Xircom]
+Init2=ATS0=0 Q0 V1 &C1&D2 &K0 &Q6 S46=O^M
+Init=AT &Q5 S46=2^M
+Reset=&F
+Econ=&Q5
+Dcon=S46=2
+
+[Zenith Quad]
+Init=ATS0=0 Q0 V1 B0&C1&D2X2^M
+
+[Zoltrix 1]
+Init=ATS0=0 Q0 V1 &C1&D2 &Q0&K4W2^M
+Econ=&Q5%C0S46=136
+Dcon=&Q5%C1S46=138
+
+[Zoltrix PCMCIA]
+Init=ATS0=0 Q0 V1 &C1&D2\N0\Q4^M
+Econ=\N3%C0
+Dcon=\N3%C1
+
+[ZyXEL U-Series Modems]
+Init=ATS0=0 Q0 V1 &C1&D2&K0&H4^M
+Econ=&K3
+Dcon=&K4
+
+

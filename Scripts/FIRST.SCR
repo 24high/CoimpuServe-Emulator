@@ -1,0 +1,11 @@
+!
+!  FIRST:
+!	Provides hook (after initializing port).
+!	Allows for special local handling to startup comm
+!	May return %Cancel or %Failure.
+!
+!+V
+! "3.9.1"
+!-V
+
+exit %Success;
